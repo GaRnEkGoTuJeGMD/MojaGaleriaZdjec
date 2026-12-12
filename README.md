@@ -1,1 +1,0 @@
-# Pozycjonowanie-I-Responsywnosc
