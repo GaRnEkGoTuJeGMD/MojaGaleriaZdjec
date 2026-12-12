@@ -1,0 +1,53 @@
+<!-- <!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moja galeria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Moja galeria zdjęć</h1>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#">Galeria</a></li>
+      <li><a href="#">O mnie</a></li>
+      <li><a href="#">Kontakt</a></li>
+    </ul>
+  </nav>
+  <section class="gallery">
+
+
+    <div class="photo-item">
+      <img src="https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/9/97/Bonnie_full_body.png/revision/latest/scale-to-width/360?cb=20180608164549&path-prefix=pl " alt="Bonnie">
+      <p class="photo-caption">1. Jedna z najbardziej lubianych postaci z FNaF'a</p>
+    
+    <div class="photo-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpS4900qLIqyreKyI5qEJyUGvfZlFv_bR4F9dgd0Yo2A&s=10" alt="Foxy">
+      <p class="photo-caption">2. Kolejna najbardziej lubiana postać z FNaF'a</p>
+
+    <div class="photo-item">
+      <img src="https://static.wikia.nocookie.net/evil/images/0/08/FreddyFazbear.png/revision/latest?cb=20260405151452&path-prefix=pl" alt="Freddy Fazbear">
+      <p class="photo-caption">3. Najbardziej iconic postać z FNaF'a</p>
+
+    <div class="photo-item">
+      <img src="https://static.wikia.nocookie.net/geometry-dash/images/6/63/Robert_Topala.png/revision/latest?cb=20160908173032&path-prefix=pl " alt="Robert Topala">
+      <p class="photo-caption">4. Twórca GD</p>
+
+    <div class="photo-item">
+      <img src="data:image/jpeg;base64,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" alt="Vortrox 92">
+      <p class="photo-caption">5. Vortrox wraz ze swoim memem</p>
+
+    <div class="photo-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdCN882IAdCA5E3GVj4r8LmEziftZe7-4PDdXG-MWhjA&s" alt="KingSammelot 55">
+      <p class="photo-caption">6. KingSammelot ze swoim memem</p>
+    
+    </div>
+  </section>
+  <footer>
+    <p>© Moja galeria <s>2025</s> 2026</p>
+  </footer>
+</body>
+</html> -->
